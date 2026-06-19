@@ -1,0 +1,27 @@
+{
+  "id": "Z1WNtgrFm3DesCmj",
+  "name": "TR-5: Dynamic Route Optimization & Exception Agent",
+  "description": "Monitors active deliveries every 15 min, fetches live traffic/weather, uses AI to assess delay impact, auto-updates routes/ETAs, notifies drivers with new instructions, and proactively alerts customers.",
+  "trigger": "Schedule (Every 15 minutes)",
+  "nodes": [
+    "Every 15 Min Route Check",
+    "Fetch Active Deliveries",
+    "Split Active Deliveries",
+    "Process Deliveries in Batches",
+    "Fetch Traffic and Weather Data",
+    "Route Optimization Agent (GPT-4o)",
+    "Significant Delay Detected?",
+    "Update Delivery Route and ETA",
+    "Notify Driver - New Route (Gmail)",
+    "Notify Customer - Delay (Gmail)",
+    "Log On-Time Delivery Status"
+  ],
+  "n8n_url": "https://aravind5.app.n8n.cloud/workflow/Z1WNtgrFm3DesCmj",
+  "credentials_required": [
+    "OpenAI API Key",
+    "Gmail OAuth2",
+    "Dispatch API Bearer Token",
+    "Traffic API Bearer Token"
+  ],
+  "domain": "Transportation"
+}

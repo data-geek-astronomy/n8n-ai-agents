@@ -1,0 +1,28 @@
+{
+  "id": "trGcBqL5lylqqmjF",
+  "name": "TR-6: Freight Exception & Carrier Resolution Agent",
+  "description": "Monitors in-transit freight hourly, classifies exceptions by severity using AI, routes critical cases to account managers and customers, logs low-priority issues.",
+  "trigger": "Schedule (Every 1 hour)",
+  "nodes": [
+    "Hourly Freight Monitoring",
+    "Fetch Shipment Tracking Data",
+    "Split Shipments",
+    "Process Shipments in Batches",
+    "Freight Exception Agent (GPT-4o)",
+    "Route by Exception Severity (critical/standard/low)",
+    "Create Critical Exception Case",
+    "Alert Account Manager - Critical (Gmail)",
+    "Notify Customer - Critical Exception (Gmail)",
+    "Create Standard Exception Case",
+    "Notify Customer - Standard Exception (Gmail)",
+    "Log Low Severity Exception"
+  ],
+  "n8n_url": "https://aravind5.app.n8n.cloud/workflow/trGcBqL5lylqqmjF",
+  "credentials_required": [
+    "OpenAI API Key",
+    "Gmail OAuth2",
+    "TMS API Bearer Token",
+    "CRM API Bearer Token"
+  ],
+  "domain": "Transportation"
+}

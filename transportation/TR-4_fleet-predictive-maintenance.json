@@ -1,0 +1,25 @@
+{
+  "id": "WXXRgxylUgXEykTx",
+  "name": "TR-4: Fleet Predictive Maintenance Agent",
+  "description": "Transportation agent that hourly polls fleet telematics, uses AI to analyze vehicle health data and DTC codes, predicts failures, automatically schedules service appointments, and alerts fleet managers via Slack for at-risk vehicles.",
+  "trigger": "Schedule (Every 1 hour)",
+  "nodes": [
+    "Hourly Telemetry Check",
+    "Fetch Fleet Telemetry",
+    "Split Vehicle Records",
+    "Process Vehicles in Batches",
+    "Predictive Maintenance Agent (GPT-4o)",
+    "Maintenance Needed?",
+    "Schedule Service Appointment",
+    "Alert Fleet Manager (Slack)",
+    "Log Healthy Vehicle Status"
+  ],
+  "n8n_url": "https://aravind5.app.n8n.cloud/workflow/WXXRgxylUgXEykTx",
+  "credentials_required": [
+    "OpenAI API Key",
+    "Slack OAuth2",
+    "Telematics API Bearer Token",
+    "Fleet Mgmt API Bearer Token"
+  ],
+  "domain": "Transportation"
+}
